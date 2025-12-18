@@ -1,0 +1,218 @@
+<manifest alg="2" build="2015.1.2.344" opt="true" iceEnabled="true" iceMarkupVersion="2" iceEnabledOptions="link,responsive" exportTarget="other" domain="www.ritag.com" resolutions="1x" timestamp="1461411491016">
+  <folder name="css">
+    <file name="site_global.css" crc="131700929"/>
+    <file name="master_a-master.css" crc="3977051768" ref="menu:blog:about:contact:index:sample-blog:gallery"/>
+    <file name="nomq_preview_master_a-master.css" crc="3991322367" ref="menu:blog:about:contact:index:sample-blog:gallery"/>
+    <file name="menu.css" crc="3885894315" ref="menu"/>
+    <file name="nomq_menu.css" crc="4199970547" ref="menu"/>
+    <file name="iefonts_menu.css" crc="321525473" ref="menu"/>
+    <file name="blog.css" crc="4034273785" ref="blog"/>
+    <file name="nomq_blog.css" crc="4017835524" ref="blog"/>
+    <file name="iefonts_blog.css" crc="321525473" ref="blog"/>
+    <file name="about.css" crc="4146807651" ref="about"/>
+    <file name="nomq_about.css" crc="472753087" ref="about"/>
+    <file name="iefonts_about.css" crc="321525473" ref="about"/>
+    <file name="contact.css" crc="4063201801" ref="contact"/>
+    <file name="nomq_contact.css" crc="471316255" ref="contact"/>
+    <file name="iefonts_contact.css" crc="321525473" ref="contact"/>
+    <file name="index.css" crc="3874680091" ref="index"/>
+    <file name="nomq_index.css" crc="294568675" ref="index"/>
+    <file name="iefonts_index.css" crc="321525473" ref="index"/>
+    <file name="sample-blog.css" crc="3949050937" ref="sample-blog"/>
+    <file name="nomq_sample-blog.css" crc="424988402" ref="sample-blog"/>
+    <file name="iefonts_sample-blog.css" crc="321525473" ref="sample-blog"/>
+    <file name="gallery.css" crc="101308594" ref="gallery"/>
+    <file name="nomq_gallery.css" crc="78800420" ref="gallery"/>
+    <file name="iefonts_gallery.css" crc="321525473" ref="gallery"/>
+  </folder>
+  <folder name="scripts">
+    <file name="jquery-1.8.3.min.js" crc="207176553" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="museutils.js" crc="3790713428" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="whatinput.js" crc="84559013" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="pie.js" crc="3827607177" ref="index:about:menu:gallery:blog"/>
+    <file name="jquery.watch.js" crc="4244854265" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="jquery.musemenu.js" crc="238543590" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="jquery.musepolyfill.bgsize.js" crc="3918880840" ref="index:about:sample-blog"/>
+    <file name="webpro.js" crc="329496574" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="form_check.php" crc="3805695515" ref="index:contact"/>
+    <file name="form_throttle.php" crc="3802629389" ref="index:contact"/>
+    <file name="form_process.php" crc="54267062" ref="index:contact"/>
+    <file name="form-u2912.php" crc="380637248" ref="index"/>
+    <file name="form-u3753.php" crc="4051208903" ref="index"/>
+    <file name="musewpslideshow.js" crc="394033048" ref="index"/>
+    <file name="jquery.museoverlay.js" crc="4265131668" ref="index"/>
+    <file name="touchswipe.js" crc="497316881" ref="index"/>
+    <file name="musewpdisclosure.js" crc="4234230767" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="html5shiv.js" crc="4241844378" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="jquery.museresponsive.js" crc="3895133147" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="form-u48970.php" crc="7326296" ref="contact"/>
+  </folder>
+  <folder name="images">
+    <file name="blank.gif" crc="4208392903" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="ritag logo4_1.png" crc="266286483" seo="true" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="underline-menubar_4.jpg" crc="3907896469" ref="index"/>
+    <file name="hero image 1.jpg" crc="510638149" ref="index"/>
+    <file name="delicious food.png" crc="336390333" ref="index"/>
+    <file name="great taste_purple.png" crc="291961164" ref="index"/>
+    <file name="international food_purple.png" crc="241594724" ref="index"/>
+    <file name="traditional food_purple.png" crc="4004467378" ref="index"/>
+    <file name="chef_1.jpg" crc="132051088" seo="true" ref="index"/>
+    <file name="dish of the day 1.jpg" crc="4120216537" seo="true" ref="index"/>
+    <file name="dish of the day 2.jpg" crc="4078791309" seo="true" ref="index"/>
+    <file name="dish of the day 3.jpg" crc="4223009129" seo="true" ref="index"/>
+    <file name="dish of the day 4.jpg" crc="245058394" seo="true" ref="index"/>
+    <file name="gallery1.jpg" crc="3985120081" seo="true" ref="index"/>
+    <file name="gallery2.jpg" crc="71627892" seo="true" ref="index"/>
+    <file name="gallery3.jpg" crc="318117541" seo="true" ref="index"/>
+    <file name="gallery4.jpg" crc="3954398878" seo="true" ref="index"/>
+    <file name="gallery5.jpg" crc="4044839131" seo="true" ref="index"/>
+    <file name="gallery6.jpg" crc="3769640334" seo="true" ref="index"/>
+    <file name="background1.jpg" crc="3925428196" ref="index"/>
+    <file name="icon-reservation-user_purple.png" crc="238650387" ref="index:contact"/>
+    <file name="icon-reservation-clock-o_purple.png" crc="172451396" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-r.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-m.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-fs.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-file-text-o_purple.png" crc="4218596085" ref="index:contact"/>
+    <file name="icon-reservation-envelope_purple.png" crc="4283413756" ref="index:contact"/>
+    <file name="icon-reservation-phone_purple.png" crc="302414002" ref="index"/>
+    <file name="chef001.png" crc="4617797" seo="true" ref="index"/>
+    <file name="chef01.jpg" crc="408395958" seo="true" ref="index:about"/>
+    <file name="chef02.jpg" crc="3770154733" seo="true" ref="index:about"/>
+    <file name="chef03.jpg" crc="4194663887" seo="true" ref="index:about"/>
+    <file name="chef04.jpg" crc="324084676" seo="true" ref="index:about"/>
+    <file name="icon-ourteam-facebook.png" crc="471489906" ref="index:about"/>
+    <file name="icon-ourteam-twitter.png" crc="3930229823" ref="index:about"/>
+    <file name="icon-ourteam-google-plus.png" crc="4213232042" ref="index:about"/>
+    <file name="icon-ourteam-linkedin.png" crc="3990816791" ref="index:about"/>
+    <file name="background2-u3495-fr.png" crc="97669988" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17.png" crc="3801364214" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-r.png" crc="3801364214" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-m.png" crc="3801364214" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-fs.png" crc="254322241" ref="index"/>
+    <file name="news1.jpg" crc="241512764" seo="true" ref="index"/>
+    <file name="news2.jpg" crc="3962116928" seo="true" ref="index"/>
+    <file name="news3.jpg" crc="21233191" seo="true" ref="index"/>
+    <file name="visiter1.jpg" crc="3958873795" ref="index"/>
+    <file name="visiter2.jpg" crc="3958873795" ref="index"/>
+    <file name="ritag logo4_2.png" crc="258355440" seo="true" ref="index:about:menu:gallery:blog:contact:sample-blog"/>
+    <file name="icon-footer-mapmarker.png" crc="4247811073" ref="index"/>
+    <file name="icon-footer-phone.png" crc="3891335944" ref="index"/>
+    <file name="icon-footer-envelope.png" crc="402043109" ref="index"/>
+    <file name="icon-footer-fax.png" crc="187582674" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-172.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-r2.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-m2.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-fs2.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-172.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-r2.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-m2.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-fs2.png" crc="426873238" ref="index"/>
+    <file name="menu bar.png" crc="272344198" ref="index"/>
+    <file name="close.png" crc="92754133" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-173.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-r3.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-m3.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-fs3.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-173.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-r3.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-m3.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-fs3.png" crc="426873238" ref="index"/>
+    <file name="chef_1300x309.jpg" crc="3790770216" seo="true" ref="index"/>
+    <file name="gallery1277x131.jpg" crc="3799228065" seo="true" ref="index"/>
+    <file name="gallery2131x131.jpg" crc="4060963732" seo="true" ref="index"/>
+    <file name="gallery3131x131.jpg" crc="4060963732" seo="true" ref="index"/>
+    <file name="gallery4131x131.jpg" crc="4060963732" seo="true" ref="index"/>
+    <file name="gallery5131x131.jpg" crc="4060963732" seo="true" ref="index"/>
+    <file name="gallery6277x131.jpg" crc="3799228065" seo="true" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-174.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-r4.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-m4.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u2914-17-fs4.png" crc="240923718" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-174.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-r4.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-m4.png" crc="3938486178" ref="index"/>
+    <file name="icon-reservation-paper-plane-u3756-17-fs4.png" crc="426873238" ref="index"/>
+    <file name="background3.jpg" crc="4089327954" ref="about"/>
+    <file name="about 01.jpg" crc="3828353416" ref="about"/>
+    <file name="menu1.jpg" crc="3763977686" seo="true" ref="menu"/>
+    <file name="menu2.jpg" crc="4186665824" seo="true" ref="menu"/>
+    <file name="menu3.jpg" crc="76131441" seo="true" ref="menu"/>
+    <file name="menu4.jpg" crc="517793044" seo="true" ref="menu"/>
+    <file name="menu5.jpg" crc="4004955102" seo="true" ref="menu"/>
+    <file name="menu6.jpg" crc="4193654433" seo="true" ref="menu"/>
+    <file name="menu7.jpg" crc="96688494" seo="true" ref="menu"/>
+    <file name="menu8.jpg" crc="4083013946" seo="true" ref="menu"/>
+    <file name="menu9.jpg" crc="3912376385" seo="true" ref="menu"/>
+    <file name="menu10.jpg" crc="287750834" seo="true" ref="menu"/>
+    <file name="menu11.jpg" crc="411482735" seo="true" ref="menu"/>
+    <file name="menu12.jpg" crc="460625072" seo="true" ref="menu"/>
+    <file name="our gallery 1.jpg" crc="4263444925" seo="true" ref="gallery"/>
+    <file name="our gallery 2.jpg" crc="520925675" seo="true" ref="gallery"/>
+    <file name="our gallery 3.jpg" crc="461369726" seo="true" ref="gallery"/>
+    <file name="our gallery 4.jpg" crc="19903362" seo="true" ref="gallery"/>
+    <file name="our gallery 5.jpg" crc="524768403" seo="true" ref="gallery"/>
+    <file name="our gallery 6.jpg" crc="37516019" seo="true" ref="gallery"/>
+    <file name="our gallery 7.jpg" crc="300778847" seo="true" ref="gallery"/>
+    <file name="our gallery 8.jpg" crc="435763417" seo="true" ref="gallery"/>
+    <file name="our gallery 1427x295.jpg" crc="76239657" seo="true" ref="gallery"/>
+    <file name="our gallery 2427x295.jpg" crc="76239657" seo="true" ref="gallery"/>
+    <file name="our gallery 3427x295.jpg" crc="76239657" seo="true" ref="gallery"/>
+    <file name="our gallery 4426x294.jpg" crc="419770684" seo="true" ref="gallery"/>
+    <file name="our gallery 5427x295.jpg" crc="76239657" seo="true" ref="gallery"/>
+    <file name="our gallery 6426x294.jpg" crc="419770684" seo="true" ref="gallery"/>
+    <file name="our gallery 7427x295.jpg" crc="76239657" seo="true" ref="gallery"/>
+    <file name="our gallery 8426x294.jpg" crc="419770684" seo="true" ref="gallery"/>
+    <file name="our gallery 1330x228.jpg" crc="3941175840" seo="true" ref="gallery"/>
+    <file name="our gallery 2331x228.jpg" crc="3941175840" seo="true" ref="gallery"/>
+    <file name="our gallery 3331x228.jpg" crc="3847627914" seo="true" ref="gallery"/>
+    <file name="our gallery 4330x228.jpg" crc="4017644538" seo="true" ref="gallery"/>
+    <file name="our gallery 5331x228.jpg" crc="3847627914" seo="true" ref="gallery"/>
+    <file name="our gallery 6330x228.jpg" crc="4017644538" seo="true" ref="gallery"/>
+    <file name="our gallery 7331x228.jpg" crc="3847627914" seo="true" ref="gallery"/>
+    <file name="our gallery 8330x228.jpg" crc="4017644538" seo="true" ref="gallery"/>
+    <file name="our gallery 2330x228.jpg" crc="3941175840" seo="true" ref="gallery"/>
+    <file name="our gallery 3330x228.jpg" crc="3941175840" seo="true" ref="gallery"/>
+    <file name="our gallery 5330x228.jpg" crc="3941175840" seo="true" ref="gallery"/>
+    <file name="our gallery 7330x228.jpg" crc="3941175840" seo="true" ref="gallery"/>
+    <file name="our news1.jpg" crc="333932876" seo="true" ref="blog"/>
+    <file name="our news2.jpg" crc="4042861533" seo="true" ref="blog"/>
+    <file name="our news3.jpg" crc="508454415" seo="true" ref="blog"/>
+    <file name="our news1521x297.jpg" crc="3929922848" seo="true" ref="blog"/>
+    <file name="our news2521x297.jpg" crc="3929922848" seo="true" ref="blog"/>
+    <file name="our news3521x297.jpg" crc="3929922848" seo="true" ref="blog"/>
+    <file name="our news1267x153.jpg" crc="294399852" seo="true" ref="blog"/>
+    <file name="our news2267x153.jpg" crc="294399852" seo="true" ref="blog"/>
+    <file name="our news3267x153.jpg" crc="294399852" seo="true" ref="blog"/>
+    <file name="u48982-17.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-r.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-m.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-fs.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-172.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-r2.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-m2.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-fs2.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-173.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-r3.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-m3.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-fs3.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-174.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-r4.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-m4.png" crc="4086162728" ref="contact"/>
+    <file name="u48982-17-fs4.png" crc="4086162728" ref="contact"/>
+    <file name="sample blog.jpg" crc="3847987566" ref="sample-blog"/>
+    <file name="popular post 1.jpg" crc="4267959701" ref="sample-blog"/>
+    <file name="popular post 2.jpg" crc="3951224105" ref="sample-blog"/>
+    <file name="popular post 3.jpg" crc="346049017" ref="sample-blog"/>
+    <file name="popular post 4.jpg" crc="3977778654" ref="sample-blog"/>
+    <file name="sample blog-u53189-fr.jpg" crc="290822788" ref="sample-blog"/>
+  </folder>
+  <file name="index.html" crc="24055167" seo="true" mt="1461411270677" redirect="true"/>
+  <file name="about.html" crc="292414467" seo="true" mt="1461408278205" redirect="true"/>
+  <file name="menu.html" crc="27648334" seo="true" mt="1461409870516" redirect="true"/>
+  <file name="gallery.html" crc="229486379" seo="true" mt="1461410017262" redirect="true"/>
+  <file name="blog.html" crc="144408963" seo="true" mt="1461410357492" redirect="true"/>
+  <file name="contact.html" crc="3797756824" seo="true" mt="1461411295712" redirect="true"/>
+  <file name="sample-blog.html" crc="4271995213" seo="true" mt="1461410450174" redirect="true"/>
+</manifest>
